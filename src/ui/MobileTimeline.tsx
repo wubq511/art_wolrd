@@ -1,14 +1,9 @@
-import { useState } from 'react';
 import { usePeriod } from '../context/PeriodContext';
 import { ArtworkCard } from './ArtworkCard';
 import { ComparisonStrip } from './ComparisonStrip';
 
 export function MobileTimeline() {
   const { periods, currentPeriod, setPeriodById } = usePeriod();
-  const [selectedId, setSelectedId] = useState<string | null>(null);
-
-  const activePeriod =
-    selectedId ? periods.find((p) => p.id === selectedId) || currentPeriod : currentPeriod;
 
   return (
     <div className="flex h-full w-full flex-col bg-space">
@@ -18,12 +13,9 @@ export function MobileTimeline() {
           {periods.map((period) => (
             <button
               key={period.id}
-              onClick={() => {
-                setPeriodById(period.id);
-                setSelectedId(period.id);
-              }}
+              onClick={() => setPeriodById(period.id)}
               className={`w-full rounded-lg border p-4 text-left transition-colors ${
-                period.id === activePeriod.id
+                period.id === currentPeriod.id
                   ? `border-period-${period.id} bg-period-${period.id}/10`
                   : 'border-white/10 bg-white/5'
               }`}
@@ -37,13 +29,13 @@ export function MobileTimeline() {
 
       <div className="max-h-[60vh] overflow-y-auto border-t border-white/10 bg-black/80 p-4">
         <div className="mb-2 text-xs font-bold uppercase tracking-widest text-white/40">
-          {activePeriod.yearRange} · {activePeriod.locationName}
+          {currentPeriod.yearRange} · {currentPeriod.locationName}
         </div>
-        <h2 className="mb-2 font-serif text-2xl text-white">{activePeriod.title}</h2>
-        <p className="mb-4 text-sm text-white/70">{activePeriod.summary}</p>
-        <ComparisonStrip gainLoss={activePeriod.gainLoss} />
+        <h2 className="mb-2 font-serif text-2xl text-white">{currentPeriod.title}</h2>
+        <p className="mb-4 text-sm text-white/70">{currentPeriod.summary}</p>
+        <ComparisonStrip gainLoss={currentPeriod.gainLoss} />
         <div className="mt-4 space-y-3">
-          {activePeriod.artworks.map((artwork) => (
+          {currentPeriod.artworks.map((artwork) => (
             <ArtworkCard key={artwork.id} artwork={artwork} />
           ))}
         </div>
