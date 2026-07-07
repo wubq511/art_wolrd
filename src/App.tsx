@@ -11,7 +11,9 @@ import { LoadingScreen } from './ui/LoadingScreen';
 import { MobileTimeline } from './ui/MobileTimeline';
 
 function useIsMobile() {
-  const [isMobile, setIsMobile] = useState(window.innerWidth < 768);
+  const [isMobile, setIsMobile] = useState(
+    typeof window !== 'undefined' ? window.innerWidth < 768 : false
+  );
 
   useEffect(() => {
     const handleResize = () => setIsMobile(window.innerWidth < 768);

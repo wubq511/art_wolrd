@@ -12,6 +12,8 @@ export function ArtworkCard({ artwork }: ArtworkCardProps) {
           src={artwork.image}
           alt={artwork.title}
           className="h-full w-full object-cover"
+          loading="lazy"
+          decoding="async"
           onError={(e) => {
             (e.target as HTMLImageElement).style.display = 'none';
           }}

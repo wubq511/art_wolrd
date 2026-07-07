@@ -1,11 +1,18 @@
-import { useEffect } from 'react';
+import { useEffect, useRef } from 'react';
 import { usePeriod } from '../context/PeriodContext';
 
 export function usePeriodSync() {
-  const { currentPeriod, setPeriodById } = usePeriod();
+  const { currentPeriod } = usePeriod();
+  const hasMounted = useRef(false);
 
-  // Sync URL when period changes
+  // Sync URL when period changes, but skip the first render so we don't
+  // overwrite the initial URL that PeriodProvider already respected.
   useEffect(() => {
+    if (!hasMounted.current) {
+      hasMounted.current = true;
+      return;
+    }
+
     const params = new URLSearchParams(window.location.search);
     if (params.get('period') !== currentPeriod.id) {
       params.set('period', currentPeriod.id);
@@ -16,13 +23,4 @@ export function usePeriodSync() {
       );
     }
   }, [currentPeriod]);
-
-  // Read URL on mount
-  useEffect(() => {
-    const params = new URLSearchParams(window.location.search);
-    const periodId = params.get('period');
-    if (periodId) {
-      setPeriodById(periodId);
-    }
-  }, [setPeriodById]);
 }
