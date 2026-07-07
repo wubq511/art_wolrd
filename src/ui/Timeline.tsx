@@ -21,17 +21,9 @@ export function Timeline() {
               <div
                 className={`relative z-10 mt-1.5 h-6 w-6 rounded-full border-2 transition-all duration-300 ${
                   isActive
-                    ? 'scale-125 border-period-egypt bg-period-egypt shadow-[0_0_15px_rgba(245,158,11,0.6)]'
+                    ? `scale-125 border-period-${period.id} bg-period-${period.id} shadow-period-${period.id}`
                     : 'border-white/30 bg-space group-hover:border-white/60'
                 }`}
-                style={{
-                  backgroundColor: isActive
-                    ? `var(--period-${period.id})`
-                    : undefined,
-                  boxShadow: isActive
-                    ? `0 0 15px var(--period-${period.id})`
-                    : undefined
-                }}
               />
               <div>
                 <div

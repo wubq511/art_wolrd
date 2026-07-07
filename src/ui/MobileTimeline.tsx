@@ -24,7 +24,7 @@ export function MobileTimeline() {
               }}
               className={`w-full rounded-lg border p-4 text-left transition-colors ${
                 period.id === activePeriod.id
-                  ? 'border-period-egypt bg-period-egypt/10'
+                  ? `border-period-${period.id} bg-period-${period.id}/10`
                   : 'border-white/10 bg-white/5'
               }`}
             >

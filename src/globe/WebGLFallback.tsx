@@ -16,7 +16,7 @@ export function WebGLFallback() {
             onClick={() => setPeriodById(period.id)}
             className={`rounded-lg border px-4 py-3 text-left transition-colors ${
               period.id === currentPeriod.id
-                ? 'border-period-egypt bg-period-egypt/10'
+                ? `border-period-${period.id} bg-period-${period.id}/10`
                 : 'border-white/10 bg-white/5 hover:bg-white/10'
             }`}
           >
