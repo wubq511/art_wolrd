@@ -16,12 +16,13 @@
       "artworks": [
         {
           "id": "egypt-1",
-          "title": "墓葬壁画（示意）",
-          "artist": "古埃及工匠",
-          "year": "约公元前 2500 年",
+          "title": "美杜姆鹅群",
+          "artist": "古埃及画工",
+          "year": "约公元前 2600 年",
           "image": "/artworks/egypt/tomb-painting.jpg",
-          "imageType": "generated",
-          "caption": "侧面眼睛、正面肩膀——清晰优先于真实。"
+          "imageType": "public-domain",
+          "caption": "侧面眼睛、正面肩膀——清晰优先于真实。",
+          "source": "https://commons.wikimedia.org/wiki/File:Meidum_geese.jpg"
         }
       ]
     },
@@ -41,12 +42,13 @@
       "artworks": [
         {
           "id": "greece-1",
-          "title": "瓶画（示意）",
-          "artist": "古希腊画家",
-          "year": "约公元前 500 年",
+          "title": "阿喀琉斯与埃阿斯掷骰子",
+          "artist": "埃克塞基亚斯（Exekias）",
+          "year": "约公元前 540–530 年",
           "image": "/artworks/greece/vase-painting.jpg",
-          "imageType": "generated",
-          "caption": "缩短法与解剖让二维表面出现了三维错觉。"
+          "imageType": "public-domain",
+          "caption": "缩短法与解剖让二维表面出现了三维错觉。",
+          "source": "https://commons.wikimedia.org/wiki/File:Akhilleus_Aias_MGEt_16757.jpg"
         }
       ]
     },
@@ -66,12 +68,13 @@
       "artworks": [
         {
           "id": "renaissance-1",
-          "title": "透视研究（示意）",
-          "artist": "马萨乔 / 达芬奇",
-          "year": "约 1427 年",
+          "title": "维特鲁威人",
+          "artist": "列奥纳多·达·芬奇",
+          "year": "约 1490 年",
           "image": "/artworks/renaissance/perspective.jpg",
-          "imageType": "generated",
-          "caption": "灭点让画面成为一个可以走进去的空间。"
+          "imageType": "public-domain",
+          "caption": "人体比例与几何秩序，文艺复兴对「真实」的丈量。",
+          "source": "https://commons.wikimedia.org/wiki/File:Da_Vinci_Vitruve_Luc_Viatour.jpg"
         }
       ]
     },
@@ -91,12 +94,13 @@
       "artworks": [
         {
           "id": "dutch-1",
-          "title": "室内光（示意）",
-          "artist": "维米尔 / 伦勃朗",
-          "year": "约 1660 年",
+          "title": "倒牛奶的女仆",
+          "artist": "约翰内斯·维米尔",
+          "year": "约 1657–1658 年",
           "image": "/artworks/dutch/interior-light.jpg",
-          "imageType": "generated",
-          "caption": "一扇窗、一面墙、一个人——光本身成为主题。"
+          "imageType": "public-domain",
+          "caption": "一扇窗、一面墙、一个人——光本身成为主题。",
+          "source": "https://commons.wikimedia.org/wiki/File:Vermeer_-_The_Milkmaid.jpg"
         }
       ]
     },
@@ -116,12 +120,13 @@
       "artworks": [
         {
           "id": "impressionism-1",
-          "title": "户外光色（示意）",
-          "artist": "莫奈 / 德加",
-          "year": "约 1874 年",
+          "title": "印象·日出",
+          "artist": "克劳德·莫奈",
+          "year": "1872 年",
           "image": "/artworks/impressionism/outdoor-light.jpg",
-          "imageType": "generated",
-          "caption": "笔触分离，远看却在视网膜上混合成光。"
+          "imageType": "public-domain",
+          "caption": "笔触分离，远看却在视网膜上混合成光。",
+          "source": "https://commons.wikimedia.org/wiki/File:Monet_-_Impression,_Sunrise.jpg"
         }
       ]
     },
@@ -141,12 +146,13 @@
       "artworks": [
         {
           "id": "modernism-1",
-          "title": "形体重构（示意）",
-          "artist": "塞尚 / 毕加索",
-          "year": "约 1907 年",
+          "title": "圣维克多山",
+          "artist": "保罗·塞尚",
+          "year": "约 1904–1906 年",
           "image": "/artworks/modernism/form-reconstruction.jpg",
-          "imageType": "generated",
-          "caption": "对象被分解为平面与几何，自然让位于形式秩序。"
+          "imageType": "public-domain",
+          "caption": "对象被分解为平面与几何，自然让位于形式秩序。",
+          "source": "https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne_-_Mont_Sainte-Victoire_-_Google_Art_Project.jpg"
         }
       ]
     }
