@@ -1,0 +1,154 @@
+{
+  "periods": [
+    {
+      "id": "egypt",
+      "title": "古埃及",
+      "subtitle": "Art for Eternity",
+      "yearRange": "约公元前 2500 年",
+      "coordinates": [29.977, 31.132],
+      "locationName": "尼罗河流域",
+      "question": "为什么放弃真实，选择清晰永恒？",
+      "summary": "古埃及艺术以法典化的图像服务于永恒。人物不是按肉眼所见描绘，而是按最能被辨识、最能持久的规则呈现。",
+      "gainLoss": {
+        "gain": "图像获得跨越时间的清晰与稳定",
+        "loss": "牺牲了自然主义的身体比例与空间深度"
+      },
+      "artworks": [
+        {
+          "id": "egypt-1",
+          "title": "墓葬壁画（示意）",
+          "artist": "古埃及工匠",
+          "year": "约公元前 2500 年",
+          "image": "/artworks/egypt/tomb-painting.jpg",
+          "imageType": "generated",
+          "caption": "侧面眼睛、正面肩膀——清晰优先于真实。"
+        }
+      ]
+    },
+    {
+      "id": "greece",
+      "title": "古希腊",
+      "subtitle": "The Great Awakening",
+      "yearRange": "约公元前 500 年",
+      "coordinates": [37.983, 23.727],
+      "locationName": "雅典",
+      "question": "如何发现「看起来像」？",
+      "summary": "希腊艺术家开始观察自然，通过修正与尝试，让雕像和瓶画看起来像一个真实的人。",
+      "gainLoss": {
+        "gain": "身体获得立体、动态与自然比例",
+        "loss": "部分神圣与永恒的符号性被削弱"
+      },
+      "artworks": [
+        {
+          "id": "greece-1",
+          "title": "瓶画（示意）",
+          "artist": "古希腊画家",
+          "year": "约公元前 500 年",
+          "image": "/artworks/greece/vase-painting.jpg",
+          "imageType": "generated",
+          "caption": "缩短法与解剖让二维表面出现了三维错觉。"
+        }
+      ]
+    },
+    {
+      "id": "renaissance",
+      "title": "文艺复兴",
+      "subtitle": "The Conquest of Reality",
+      "yearRange": "约 1400–1500 年",
+      "coordinates": [43.7696, 11.2558],
+      "locationName": "佛罗伦萨",
+      "question": "如何用透视与解剖征服真实？",
+      "summary": "文艺复兴重新发现希腊罗马的知识，用线性透视、解剖学和光影将平面变为可信的世界。",
+      "gainLoss": {
+        "gain": "空间、体积、人体前所未有地真实",
+        "loss": "构图有时被数学规则支配，失去中世纪的神圣平面性"
+      },
+      "artworks": [
+        {
+          "id": "renaissance-1",
+          "title": "透视研究（示意）",
+          "artist": "马萨乔 / 达芬奇",
+          "year": "约 1427 年",
+          "image": "/artworks/renaissance/perspective.jpg",
+          "imageType": "generated",
+          "caption": "灭点让画面成为一个可以走进去的空间。"
+        }
+      ]
+    },
+    {
+      "id": "dutch",
+      "title": "荷兰黄金时代",
+      "subtitle": "The Mirror of Nature",
+      "yearRange": "约 1600 年",
+      "coordinates": [52.3676, 4.9041],
+      "locationName": "阿姆斯特丹",
+      "question": "镜子如何照进日常生活？",
+      "summary": "荷兰市民市场支持了非宗教、非宫廷的艺术。画家用新获得的技艺描绘普通人、室内、光线和瞬间。",
+      "gainLoss": {
+        "gain": "日常现实获得尊严与诗意",
+        "loss": "宗教与历史题材的宏大叙事被削弱"
+      },
+      "artworks": [
+        {
+          "id": "dutch-1",
+          "title": "室内光（示意）",
+          "artist": "维米尔 / 伦勃朗",
+          "year": "约 1660 年",
+          "image": "/artworks/dutch/interior-light.jpg",
+          "imageType": "generated",
+          "caption": "一扇窗、一面墙、一个人——光本身成为主题。"
+        }
+      ]
+    },
+    {
+      "id": "impressionism",
+      "title": "印象派",
+      "subtitle": "Light and Colour",
+      "yearRange": "约 1870 年",
+      "coordinates": [48.8566, 2.3522],
+      "locationName": "巴黎",
+      "question": "如何捕捉光的瞬间？",
+      "summary": "印象派走出画室，用纯色与短笔触记录眼睛在某一瞬间看到的反光，而非物体固定的固有色。",
+      "gainLoss": {
+        "gain": "画面获得空气、颤动与现场感",
+        "loss": "轮廓、叙事与学院式的完成度被放弃"
+      },
+      "artworks": [
+        {
+          "id": "impressionism-1",
+          "title": "户外光色（示意）",
+          "artist": "莫奈 / 德加",
+          "year": "约 1874 年",
+          "image": "/artworks/impressionism/outdoor-light.jpg",
+          "imageType": "generated",
+          "caption": "笔触分离，远看却在视网膜上混合成光。"
+        }
+      ]
+    },
+    {
+      "id": "modernism",
+      "title": "现代主义",
+      "subtitle": "Experimental Art",
+      "yearRange": "约 1900 年起",
+      "coordinates": [48.8566, 2.3522],
+      "locationName": "巴黎 / 欧洲",
+      "question": "当摄影能复制真实，绘画何为？",
+      "summary": "摄影接管了再现功能后，艺术家转向结构、情感、形式本身。再现不再是绘画的唯一任务。",
+      "gainLoss": {
+        "gain": "绘画获得形式、色彩与表现的自由",
+        "loss": "共享的视觉共识被打破，观众需要新的解码能力"
+      },
+      "artworks": [
+        {
+          "id": "modernism-1",
+          "title": "形体重构（示意）",
+          "artist": "塞尚 / 毕加索",
+          "year": "约 1907 年",
+          "image": "/artworks/modernism/form-reconstruction.jpg",
+          "imageType": "generated",
+          "caption": "对象被分解为平面与几何，自然让位于形式秩序。"
+        }
+      ]
+    }
+  ]
+}
