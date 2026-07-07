@@ -3,6 +3,7 @@ import { GlobeCanvas } from './globe/GlobeCanvas';
 import { usePeriodSync } from './hooks/usePeriodSync';
 import { Timeline } from './ui/Timeline';
 import { PeriodDetail } from './ui/PeriodDetail';
+import { LoadingScreen } from './ui/LoadingScreen';
 
 function AppContent() {
   usePeriodSync();
@@ -19,6 +20,7 @@ function AppContent() {
 function App() {
   return (
     <PeriodProvider>
+      <LoadingScreen />
       <AppContent />
     </PeriodProvider>
   );
