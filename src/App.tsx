@@ -1,9 +1,19 @@
-import { PeriodProvider } from './context/PeriodContext';
+import { PeriodProvider, usePeriod } from './context/PeriodContext';
+import { GlobeCanvas } from './globe/GlobeCanvas';
+import { usePeriodSync } from './hooks/usePeriodSync';
 
 function AppContent() {
+  usePeriodSync();
+  const { currentPeriod } = usePeriod();
+
   return (
-    <div className="flex h-full w-full items-center justify-center">
-      <h1 className="text-3xl font-serif text-white">世界艺术地球仪</h1>
+    <div className="relative h-full w-full bg-space">
+      <GlobeCanvas />
+      <div className="pointer-events-none absolute inset-0 z-10 flex items-center justify-center">
+        <h1 className="text-4xl font-serif text-white text-shadow">
+          {currentPeriod.title}
+        </h1>
+      </div>
     </div>
   );
 }
